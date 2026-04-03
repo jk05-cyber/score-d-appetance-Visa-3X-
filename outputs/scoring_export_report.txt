@@ -1,0 +1,10 @@
+Scoring BMCI Visa 3x
+Seuil de prediction: 0.9300
+Nombre total de clients scores: 6000
+Nombre de clients cibles: 510
+
+Repartition par segment d appetence:
+segment_appetence  nb_clients
+           Faible        2498
+          Moyenne        1812
+            Forte        1690
